@@ -1,0 +1,95 @@
+<div class="container">
+  <div class="row m-2">
+    <div class="col-6">User List</div>
+    <div class="col-6 text-end">
+      <button class="btn btn-primary" (click)="addNew()">Add New</button>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-12">
+      <table class="table table-table-bordered">
+        <thead>
+          <tr>
+            <th>SrNo</th>
+            <th>Name</th>
+            <th>UserName</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>111</td>
+            <td>111</td>
+            <td>111</td>
+            <td>111</td>
+          </tr>
+          <tr>
+            <td>222</td>
+            <td>222</td>
+            <td>222</td>
+            <td>222</td>
+          </tr>
+          <tr>
+            <td>333</td>
+            <td>333</td>
+            <td>333</td>
+            <td>333</td>
+          </tr>
+          <tr>
+            <td>444</td>
+            <td>444</td>
+            <td>444</td>
+            <td>444</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <!-- The Modal -->
+  <div class="modal" #myModal>
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h4 class="modal-title">Add New User List</h4>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            (click)="closeModal()"
+          ></button>
+        </div>
+
+        <!-- Modal body -->
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-6">
+              <label for="">Name</label><input type="form-control" />
+            </div>
+            <div class="col-6">
+              <label for="">User Name</label><input type="form-control" />
+            </div>
+            <div class="col-6">
+              <label for="">Email</label><input type="form-control" />
+            </div>
+            <div class="col-6">
+              <label for="">Password</label><input type="form-control" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal footer -->
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn btn-danger"
+            (click)="closeModal()"
+            data-bs-dismiss="modal"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

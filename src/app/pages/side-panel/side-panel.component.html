@@ -1,0 +1,190 @@
+<div class="row">
+  <div [ngClass]="isSidePanelOpen() == true ? 'col-8' : 'col-12'">
+    <div class="card">
+      <div class="card-header bg-warning">
+        <div class="row">
+          <div class="col-6">User List</div>
+          <div class="col-6 text-end">
+            <button class="btn btn-success" (click)="openSidePanel()">
+              Add New
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-12">
+            <table class="table table-table-bordered">
+              <thead>
+                <tr>
+                  <th>SrNo</th>
+                  <th>Name</th>
+                  <th>UserName</th>
+                  <th>Email</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>111</td>
+                  <td>111</td>
+                  <td>111</td>
+                  <td>111</td>
+                </tr>
+                <tr>
+                  <td>222</td>
+                  <td>222</td>
+                  <td>222</td>
+                  <td>222</td>
+                </tr>
+                <tr>
+                  <td>333</td>
+                  <td>333</td>
+                  <td>333</td>
+                  <td>333</td>
+                </tr>
+                <tr>
+                  <td>444</td>
+                  <td>444</td>
+                  <td>444</td>
+                  <td>444</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-4" *ngIf="isSidePanelOpen()">
+    <div class="card">
+      <div class="card-header bg-warning">
+        <div class="row">
+          <div class="col-6">New User</div>
+          <div class="col-6 text-end">
+            <button class="btn btn-secondary m-2" (click)="closeSidePanel()">
+              Close
+            </button>
+            <button class="btn btn-success">Save</button>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-4 mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" />
+          </div>
+          <div class="col-4 mb-3">
+            <label class="form-label">User Name</label>
+            <input type="text" class="form-control" />
+          </div>
+          <div class="col-4 mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" />
+          </div>
+          <div class="col-4 mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<hr />
+<hr />
+<div class="row">
+  <div class="col-12" *ngIf="isCurrentView() == 'List'; else showFormBlock">
+    <div class="card">
+      <div class="card-header bg-warning">
+        <div class="row">
+          <div class="col-6">User List</div>
+          <div class="col-6 text-end">
+            <button class="btn btn-success" (click)="toggleView()">
+              Add New
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-12">
+            <table class="table table-table-bordered">
+              <thead>
+                <tr>
+                  <th>SrNo</th>
+                  <th>Name</th>
+                  <th>UserName</th>
+                  <th>Email</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>111</td>
+                  <td>111</td>
+                  <td>111</td>
+                  <td>111</td>
+                </tr>
+                <tr>
+                  <td>222</td>
+                  <td>222</td>
+                  <td>222</td>
+                  <td>222</td>
+                </tr>
+                <tr>
+                  <td>333</td>
+                  <td>333</td>
+                  <td>333</td>
+                  <td>333</td>
+                </tr>
+                <tr>
+                  <td>444</td>
+                  <td>444</td>
+                  <td>444</td>
+                  <td>444</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<ng-template #showFormBlock>
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header bg-warning">
+        <div class="row">
+          <div class="col-6">New User</div>
+          <div class="col-6 text-end">
+            <button class="btn btn-secondary m-2" (click)="toggleView()">
+              Close
+            </button>
+            <button class="btn btn-success">Save</button>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <div class="col-4 mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" />
+          </div>
+          <div class="col-4 mb-3">
+            <label class="form-label">User Name</label>
+            <input type="text" class="form-control" />
+          </div>
+          <div class="col-4 mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" />
+          </div>
+          <div class="col-4 mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</ng-template>
